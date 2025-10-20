@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "skipLibCheck": true
+  },
+  "include": [
+    "./**/*.ts",
+    "../projects/**/src/**/*.stories.ts",
+    "../projects/**/src/**/*.stories.mdx"
+  ],
+  "exclude": [
+    "../projects/**/src/**/*.spec.ts"
+  ]
+}

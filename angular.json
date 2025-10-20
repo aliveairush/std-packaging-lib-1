@@ -12,6 +12,14 @@
        "architect": {
         "storybook": {
           "builder": "@storybook/angular:start-storybook",
+          "configurations": {
+            "production": {
+              "tsConfig": "./storybook/tsconfig.json"
+            },
+            "development": {
+              "tsConfig": "./storybook/tsconfig.json"
+            }
+          },
           "options": {
             "configDir": ".storybook",
             "browserTarget": "button:build",
@@ -21,6 +29,14 @@
         },
         "build-storybook": {
           "builder": "@storybook/angular:build-storybook",
+          "configurations": {
+            "production": {
+              "tsConfig": "./storybook/tsconfig.json"
+            },
+            "development": {
+              "tsConfig": "./storybook/tsconfig.json"
+            }
+          },
           "options": {
             "configDir": ".storybook",
             "browserTarget": "button:build",

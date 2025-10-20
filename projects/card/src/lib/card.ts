@@ -1,5 +1,5 @@
 import {Component, input} from '@angular/core';
-import { Button } from '@saa-ui/button'; // ← use the other library
+import { Button } from '@saa-test-ui/button'; // ← use the other library
 
 @Component({
   selector: 'saa-card',

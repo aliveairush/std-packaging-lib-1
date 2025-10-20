@@ -8,7 +8,15 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "storybook": "ng run sb-host:storybook",
-    "build-storybook": "ng run sb-host:build-storybook"
+    "build-storybook": "ng run sb-host:build-storybook",
+    "###___BUILD CONFIG__####": "",
+    "build:button": "ng build button",
+    "build:card": "pnpm build:button && ng build card",
+    "build:all": "pnpm build:button && pnpm build:card",
+
+    "###___PACK CONFIG__####": "",
+    "pack:button": "pnpm build:button && cd dist/button && npm pack",
+    "pack:card": "pnpm build:card && cd dist/card && npm pack"
   },
   "prettier": {
     "printWidth": 100,
