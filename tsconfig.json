@@ -3,6 +3,11 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@saa-ui/button": ["projects/button/src/public-api.ts"],
+      "@saa-ui/card": ["projects/card/src/public-api.ts"]
+    },
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
@@ -22,5 +27,24 @@
     "typeCheckHostBindings": true,
     "strictTemplates": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/button/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/button/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/card/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/card/tsconfig.spec.json"
+    }
+  ],
+  "include": [
+    ".storybook/**/*.ts",
+    "projects/**/src/**/*.stories.ts",
+    "projects/**/src/**/*.stories.mdx"
+  ]
 }
