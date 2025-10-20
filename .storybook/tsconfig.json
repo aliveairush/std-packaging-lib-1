@@ -2,8 +2,14 @@
   "extends": "../tsconfig.json",
   "compilerOptions": {
     "types": ["node"],
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "baseUrl": "../",
+    "paths": {
+      "@saa-test-ui/button": ["projects/button/src/public-api.ts"],
+      "@saa-test-ui/card": ["projects/card/src/public-api.ts"]
+    }
   },
+
   "include": [
     "./**/*.ts",
     "../projects/**/src/**/*.stories.ts",

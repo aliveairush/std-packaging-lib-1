@@ -3,6 +3,7 @@ import { Button } from '@saa-test-ui/button'; // ← use the other library
 
 @Component({
   selector: 'saa-card',
+  standalone: true,
   imports: [
     Button
   ],

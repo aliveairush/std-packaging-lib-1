@@ -3,6 +3,9 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": {
+    "paths": {
+      "@saa-test-ui/button": ["dist/button"]  // <--  ONLY for library build
+    },
     "outDir": "../../out-tsc/lib",
     "declaration": true,
     "declarationMap": true,

@@ -4,10 +4,6 @@
   "compileOnSave": false,
   "compilerOptions": {
     "baseUrl": "./",
-    "paths": {
-      "@saa-test-ui/button": ["projects/button/src/public-api.ts"],
-      "@saa-test-ui/card": ["projects/card/src/public-api.ts"]
-    },
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
